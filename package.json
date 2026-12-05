@@ -10,7 +10,7 @@
     "build-page-only": "rollup --config rollup.config.pages.mjs && cp go-bingai-pass.wasm ./functions/",
     "build-worker": "npm run download-go-bingai-pass && npm run build-worker-only",
     "build-page": "npm run download-go-bingai-pass && npm run build-page-only",
-    "iptest": "npx tsc ./iptest/iiptest.ts && node ./iptest/iiptest.js"
+    "iptest": "npx tsc ./iptest/iptest.ts && node ./iptest/iptest.js"
   },
   "devDependencies": {
     "@ampproject/rollup-plugin-closure-compiler": "^0.27.0",
